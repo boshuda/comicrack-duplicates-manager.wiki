@@ -1,13 +1,14 @@
-DUPLICATES MANAGER FOR [ComicRack](http://comicrack.cyolito.com/)
-NEW VERSION 0.9
-Updated with NEW RULES, see the rules wiki
+DUPLICATES MANAGER FOR [ComicRack](http://comicrack.cyolito.com/)  
+NEW VERSION 0.9  
+Updated with NEW RULES, see the rules wiki  
 v0.9 -> 
 
-   Added:    - New rules: 
-                    - scan keep/remove
-             - New toolbar icon
-             - Fix for typos and rare crash
-Complete CHANGELOG
+Added:
+- New rules: 
+- scan keep/remove
+- New toolbar icon
+- Fix for typos and rare crash
+Complete CHANGELOG  
 
 IMPORTANT NOTICE (UPDATED AS OF VERSION 0.5)
 Since I do not want to mess with your files & library before we are sure this thing works right,
